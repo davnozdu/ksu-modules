@@ -1,5 +1,7 @@
 # KernelSU modules for Galaxy Tab S11 Ultra (SM-X936B)
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
+
 Device context: One UI 9 / Android 17, KernelSU Next 3.4.x **without a metamodule**, root obtained by an exploit:
 every boot first runs unrooted, then KernelSU soft-restarts `system_server`.
 Because of that, `system/` overlays in modules are not applied and `pm uninstall --user 0` of system apps does not persist.
@@ -35,3 +37,13 @@ and shows the log (`/data/adb/rvmm-fix/log.txt`). `bin/ksu_profile` comes from j
 ./build.sh            # -> dist/<id>-<version>.zip
 adb push dist/*.zip /sdcard/Download/   # then install in KernelSU Next
 ```
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
